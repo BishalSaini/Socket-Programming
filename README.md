@@ -42,20 +42,6 @@ The client and server exchange encrypted messages over the network using **AES e
 
 ---
 
-## Example
-**Input (Client):**
-```
-SetA-Two
-```
-
-**Output (Client):**
-```
-Server Response:
-2
-09-05-2020 15:30:30
-09-05-2020 15:30:31
-```
-
 ---
 
 ## How to Run
