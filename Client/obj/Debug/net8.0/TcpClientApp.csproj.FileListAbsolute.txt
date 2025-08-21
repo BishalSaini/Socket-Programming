@@ -1,0 +1,14 @@
+C:\TcpAssignment\TcpClientApp\bin\Debug\net8.0\TcpClientApp.exe
+C:\TcpAssignment\TcpClientApp\bin\Debug\net8.0\TcpClientApp.deps.json
+C:\TcpAssignment\TcpClientApp\bin\Debug\net8.0\TcpClientApp.runtimeconfig.json
+C:\TcpAssignment\TcpClientApp\bin\Debug\net8.0\TcpClientApp.dll
+C:\TcpAssignment\TcpClientApp\bin\Debug\net8.0\TcpClientApp.pdb
+C:\TcpAssignment\TcpClientApp\obj\Debug\net8.0\TcpClientApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\TcpAssignment\TcpClientApp\obj\Debug\net8.0\TcpClientApp.AssemblyInfoInputs.cache
+C:\TcpAssignment\TcpClientApp\obj\Debug\net8.0\TcpClientApp.AssemblyInfo.cs
+C:\TcpAssignment\TcpClientApp\obj\Debug\net8.0\TcpClientApp.csproj.CoreCompileInputs.cache
+C:\TcpAssignment\TcpClientApp\obj\Debug\net8.0\TcpClientApp.dll
+C:\TcpAssignment\TcpClientApp\obj\Debug\net8.0\refint\TcpClientApp.dll
+C:\TcpAssignment\TcpClientApp\obj\Debug\net8.0\TcpClientApp.pdb
+C:\TcpAssignment\TcpClientApp\obj\Debug\net8.0\TcpClientApp.genruntimeconfig.cache
+C:\TcpAssignment\TcpClientApp\obj\Debug\net8.0\ref\TcpClientApp.dll
