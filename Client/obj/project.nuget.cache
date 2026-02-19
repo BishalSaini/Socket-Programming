@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "8IvacqoFLag=",
+  "dgSpecHash": "kV2ikYDvZvo=",
   "success": true,
-  "projectFilePath": "C:\\TcpAssignment\\TcpClientApp\\Client.csproj",
+  "projectFilePath": "C:\\Socket-Programming\\Client\\Client.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\visha\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.13\\microsoft.netcore.app.ref.8.0.13.nupkg.sha512",
     "C:\\Users\\visha\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.13\\microsoft.windowsdesktop.app.ref.8.0.13.nupkg.sha512",

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\TcpAssignment\\TcpServerApp\\Server.csproj": {}
+    "C:\\Socket-Programming\\Server\\Server.csproj": {}
   },
   "projects": {
-    "C:\\TcpAssignment\\TcpServerApp\\Server.csproj": {
+    "C:\\Socket-Programming\\Server\\Server.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\TcpAssignment\\TcpServerApp\\Server.csproj",
+        "projectUniqueName": "C:\\Socket-Programming\\Server\\Server.csproj",
         "projectName": "Server",
-        "projectPath": "C:\\TcpAssignment\\TcpServerApp\\Server.csproj",
+        "projectPath": "C:\\Socket-Programming\\Server\\Server.csproj",
         "packagesPath": "C:\\Users\\visha\\.nuget\\packages\\",
-        "outputPath": "C:\\TcpAssignment\\TcpServerApp\\obj\\",
+        "outputPath": "C:\\Socket-Programming\\Server\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
